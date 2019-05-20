@@ -1,6 +1,3 @@
-# 1.Introduction
-# 2.Joy Ride
-# 3.Probability
 # 4.Conditional Probability
 # 5.Programming Probability in Python
 # 6.Bayes' Rule
