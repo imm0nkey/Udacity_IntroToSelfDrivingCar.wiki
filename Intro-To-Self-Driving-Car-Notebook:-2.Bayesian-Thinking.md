@@ -6,8 +6,6 @@
 (4) P(A∣B) means "the probability of A given B                         
 # 8.Probability Distributions          
 CLT: Central Limit Theorem              
-# 9.Programming Probability Distributions      
-
 # 10.Gaussian Distributions
 # 11.Robot Localization
 # 12.Histogram Filter in Python
