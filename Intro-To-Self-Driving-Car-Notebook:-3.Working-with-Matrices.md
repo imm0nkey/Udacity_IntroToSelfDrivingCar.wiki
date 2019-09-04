@@ -9,6 +9,5 @@ Particle Filters: continuous, multi-modal
 measurement update: Bayes rule, product, multiplication     
 prediction: Total probability, convolution, addition          
 Gaussian's      
-# 3.State and Object-Oriented Programming    
 # 4.Matrices and Transformation of State   
 # 5.Implement Matrix Class    
